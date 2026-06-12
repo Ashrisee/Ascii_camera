@@ -1,4 +1,4 @@
-# 🟢 ASCII Camera
+# ASCII Camera
 
 > **Live webcam → neon green ASCII art. Straight from your terminal.**  
 > Looks like you're hacking the Matrix. Because you kind of are.
@@ -9,7 +9,7 @@ $@B%8&WM#*oahkbdpqwmZO0QLCJUYXzcvunxrjft/\|()1{}[]?-_+~<>i!lI;:,"^`'.
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
@@ -25,7 +25,7 @@ $@B%8&WM#*oahkbdpqwmZO0QLCJUYXzcvunxrjft/\|()1{}[]?-_+~<>i!lI;:,"^`'.
 
 ---
 
-## 🖥 What It Looks Like
+## What It Looks Like
 
 - **Default (neon green)** — every character glows `rgb(0, 230, 80)` — the classic hacker terminal green
 - **Color mode (`c`)** — each character is tinted with its original pixel color via ANSI true-color
@@ -33,7 +33,7 @@ $@B%8&WM#*oahkbdpqwmZO0QLCJUYXzcvunxrjft/\|()1{}[]?-_+~<>i!lI;:,"^`'.
 
 ---
 
-## 🛠 Requirements
+## Requirements
 
 - Python **3.10+**
 - A connected webcam
@@ -41,7 +41,7 @@ $@B%8&WM#*oahkbdpqwmZO0QLCJUYXzcvunxrjft/\|()1{}[]?-_+~<>i!lI;:,"^`'.
 
 ---
 
-## 📦 Installation
+## Installation
 
 ```bash
 # 1. Clone
@@ -63,7 +63,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Running
+## Running
 
 ```bash
 python main.py
@@ -73,7 +73,7 @@ python main.py
 
 ---
 
-## ⌨️ Keyboard Controls
+## Keyboard Controls
 
 | Key | Action |
 |-----|--------|
@@ -89,7 +89,7 @@ python main.py
 
 ---
 
-## 🗂 Project Structure
+## Project Structure
 
 ```
 ascii-camera/
@@ -100,7 +100,7 @@ ascii-camera/
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 1. **Capture** — OpenCV grabs a 1280×720 frame from the webcam each iteration.
 2. **Mirror** — Flipped horizontally for a natural mirror feel.
@@ -113,7 +113,7 @@ ascii-camera/
 
 ---
 
-## 🖥 Platform Notes
+## Platform Notes
 
 | Platform | Key Input | Notes |
 |----------|-----------|-------|
@@ -122,6 +122,6 @@ ascii-camera/
 
 ---
 
-## 📄 License
+##  License
 
 MIT — do whatever you like.
