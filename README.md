@@ -1,12 +1,14 @@
 # ASCII Camera
 
+<img width="1491" height="737" alt="image" src="https://github.com/user-attachments/assets/de53e011-7285-496a-8aa2-0a0ee5d2e40c" />
+
+
 > **Live webcam → neon green ASCII art. Straight from your terminal.**  
 > Looks like you're hacking the Matrix. Because you kind of are.
 
 ```
 $@B%8&WM#*oahkbdpqwmZO0QLCJUYXzcvunxrjft/\|()1{}[]?-_+~<>i!lI;:,"^`'.
 ```
-
 ---
 
 ## Features
